@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://beq23gdiey83n"]
+
+[ext_resource type="Script" uid="uid://dtpilmwagmtec" path="res://scripts/main.gd" id="1_2wvny"]
+[ext_resource type="PackedScene" uid="uid://d4tmtowq44od" path="res://secnes/main_menu_ui.tscn" id="1_kn2el"]
+[ext_resource type="Resource" uid="uid://b557r8lnan87l" path="res://assets/resources/in_between_games_res.tres" id="2_scd1o"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_scd1o"]
+properties/0/path = NodePath(".:player_datas")
+properties/0/spawn = true
+properties/0/replication_mode = 2
+
+[node name="Main" type="Node" unique_id=93305547 node_paths=PackedStringArray("game_container")]
+script = ExtResource("1_2wvny")
+in_between_game_res = ExtResource("2_scd1o")
+game_container = NodePath("GameContainer")
+
+[node name="GameContainer" type="Node" parent="." unique_id=827764410]
+
+[node name="MainMenuUi" parent="GameContainer" unique_id=384359078 instance=ExtResource("1_kn2el")]
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=836144685]
+replication_config = SubResource("SceneReplicationConfig_scd1o")
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=128675010]
+spawn_path = NodePath("../GameContainer")
+
+[connection signal="child_entered_tree" from="GameContainer" to="." method="_on_game_container_child_entered_tree"]

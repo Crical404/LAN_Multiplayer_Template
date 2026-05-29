@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://0sgy4uiltiu7"]
+
+[ext_resource type="Script" uid="uid://bfcss44vaowon" path="res://scripts/lobby_network_player.gd" id="1_jin4l"]
+[ext_resource type="Texture2D" uid="uid://diy7b2s6fnbjh" path="res://icon.svg" id="1_vxrti"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jin4l"]
+font_size = 25
+
+[node name="LobbyNetworkPlayer" type="HBoxContainer" unique_id=1791053828 node_paths=PackedStringArray("name_label")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_jin4l")
+name_label = NodePath("PanelContainer/HBoxContainer/VBoxContainer/NameContainer/Name")
+
+[node name="Control" type="Control" parent="." unique_id=896485265]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.1
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=606296491]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer" unique_id=381813719]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="PanelContainer/HBoxContainer" unique_id=1645342929]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=1484638634]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Control" type="Control" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=1580582396]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.43
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=335044059]
+layout_mode = 2
+texture = ExtResource("1_vxrti")
+
+[node name="Control2" type="Control" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=1533440912]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.14
+
+[node name="NameContainer" type="PanelContainer" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=537096135]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="PanelContainer/HBoxContainer/VBoxContainer/NameContainer" unique_id=1920750085]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+text = "Crical"
+label_settings = SubResource("LabelSettings_jin4l")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+
+[node name="Control3" type="Control" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=1930048594]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.43
+
+[node name="Control2" type="Control" parent="PanelContainer/HBoxContainer" unique_id=47009322]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.2
+
+[node name="Control2" type="Control" parent="." unique_id=1264269103]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.1

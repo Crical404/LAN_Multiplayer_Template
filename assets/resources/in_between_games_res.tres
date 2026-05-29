@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InBetweenGamesRes" format=3 uid="uid://b557r8lnan87l"]
+
+[ext_resource type="Script" uid="uid://go2f6bf5lb87" path="res://scripts/resources_script/in_between_games_res.gd" id="1_phjmj"]
+
+[resource]
+script = ExtResource("1_phjmj")
+game_paths_from_ids = Dictionary[int, String]({
+0: "uid://s5kintlp8dod"
+})
+metadata/_custom_type_script = "uid://go2f6bf5lb87"
